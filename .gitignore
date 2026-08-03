@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Sibling project directories.
+#
+# Each of these is a standalone Git repository that merely lives inside this
+# folder for local convenience -- none of them belongs to this (public) org
+# profile repo. RobustEHR/ in particular contains MIMIC-IV clinical notes,
+# governed by the PhysioNet Credentialed Health Data Use Agreement, and a UMLS
+# release governed by the Metathesaurus Licence Agreement, both under its own
+# gitignored data/ directory.
+#
+# Today their nested .git directories make `git add -A` stage them as gitlinks
+# (a bare commit SHA) rather than as file contents, so nothing leaks. But that
+# protection is incidental: it vanishes the moment a .git directory is moved or
+# renamed, or the tree is copied without it. These ignore rules are the durable
+# version of that protection.
+MIPA/
+MIPA-datacard/
+RobustEHR/
